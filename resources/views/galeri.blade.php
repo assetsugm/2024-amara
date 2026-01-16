@@ -29,30 +29,18 @@
                 <div class="collapse navbar-collapse" id="navbarNavDropdown">
                     <ul class="navbar-nav">
                         <li class="nav-item mx-1">
-                            <a class="nav-link" aria-current="page" href="#tentang">Tentang Kami</a>
+                            <a class="nav-link" aria-current="page" href="/tentang">Tentang Kami</a>
                         </li>
                         <li class="nav-item mx-1">
-                            <a class="nav-link" href="#struktur">Struktur Organisasi</a>
+                            <a class="nav-link" href="/struktur">Struktur Organisasi</a>
                         </li>
                         <li class="nav-item mx-1">
-                            <a class="nav-link" href="#visi">Visi Misi</a>
+                            <a class="nav-link" href="/struktur#visi">Visi Misi</a>
                         </li>
                         <li class="nav-item mx-1">
-                            <a class="nav-link" href="#lokasi">Lokasi</a>
+                            <a class="nav-link" href="/galeri">Galeri</a>
                         </li>
-                        <li class="nav-item mx-1">
-                            <a class="nav-link" href="#galeri">Galeri</a>
-                        </li>
-                        <div class="dropdown">
-                            <button class="btn dropdown-toggle" type="button" id="dropdownMenuButton1"
-                                data-bs-toggle="dropdown" aria-expanded="false">
-                                Vote
-                            </button>
-                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
-                                <li><a class="dropdown-item" href="/livecount">Live Count</a></li>
-                                <li><a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#myModal">Voting</a></li>
-                            </ul>
-                        </div>
+                       
                     </ul>
                 </div>
             </div>
@@ -62,7 +50,7 @@
     <!-- Button trigger modal -->
 
     <!-- Modal -->
-    <div class="modal" id="myModal">
+    {{-- <div class="modal" id="myModal">
         <div class="modal-dialog ">
             <div class="modal-content">
                 <div class="modal-header border-bottom-0">
@@ -93,7 +81,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> --}}
 
     <main>
             <section id="galeri" class="new-page">
@@ -102,20 +90,18 @@
                 </div>
                 
                 <div class="container mt-5 mb-5 d-flex justify-content-center align-items-center">
-                        <a href="#" class="mx-1"><button class="mx-2 btn-galeri kotak @if(request()->path() == 'galeri/2019') active @endif" data-year="2019">2019</button></a>
-                        <a href="#" class="mx-1"><button class="mx-2 btn-galeri kotak @if(request()->path() == 'galeri/2020') active @endif" data-year="2020">2020</button></a>
-                        <a href="#" class="mx-1"><button class="mx-2 btn-galeri kotak @if(request()->path() == 'galeri/2021') active @endif" data-year="2021">2021</button></a>
+                        
                         <a href="#" class="mx-1"><button class="mx-2 btn-galeri kotak @if(request()->path() == 'galeri/2022') active @endif" data-year="2022">2022</button></a>
                         <a href="#" class="mx-1"><button class="mx-2 btn-galeri kotak @if(request()->path() == 'galeri/2023') active @endif" data-year="2023">2023</button></a>
+                        <a href="#" class="mx-1"><button class="mx-2 btn-galeri kotak @if(request()->path() == 'galeri/2024') active @endif" data-year="2024">2024</button></a>
                 </div>
 
                 <ul class="rem-masonry judul" style="max-width: 100%!important;">
-                    @if(isset($images) && count($images) > 0)
-                        @foreach ($images as $image)
-                            <li><img src="{{ asset('gallery/' . $image) }}" alt="masonry" style="border-radius: 10px;"></li>
-                        @endforeach
-                    @elseif(count($images) == 0)
-                        <p class="text-center">Oops! No photos found.</p>
+                    @if (isset($images))
+                        
+                    @foreach ($images as $image)
+                        <li><img src="{{ asset('gallery/' . $image) }}" alt="masonry" style="border-radius: 10px;"></li>
+                    @endforeach
                     @else
                         <li><img src="{{ asset('gallery/2022/1.jpg') }}" alt="masonry" style="border-radius: 10px;"></li>
                         <li><img src="{{ asset('gallery/2022/2.jpg') }}" alt="masonry" style="border-radius: 10px;"></li>
@@ -304,14 +290,10 @@
     <div class="container">
         <footer class="py-3 my-4 footer">
             <ul class="nav justify-content-center border-bottom pb-3 mb-3">
-                <li class="nav-item"><a href="#tentang" class="nav-link px-2 text-muted">Tentang Kami</a></li>
-                <li class="nav-item"><a href="#struktur" class="nav-link px-2 text-muted">Struktur Organisasi</a></li>
-                <li class="nav-item"><a href="#visi" class="nav-link px-2 text-muted">Visi Misi</a></li>
-                <li class="nav-item"><a href="#lokasi" class="nav-link px-2 text-muted">Lokasi</a></li>
-                <li class="nav-item"><a href="#galeri" class="nav-link px-2 text-muted">Galeri</a></li>
-                <li class="nav-item"><a href="#media" class="nav-link px-2 text-muted">Media Partner</a></li>
-                <li class="nav-item"><a href="#" class="nav-link px-2 text-muted">Vote</a></li>
-                <li class="nav-item"><a href="#" class="nav-link px-2 text-muted">Hubungi Kami</a></li>
+                <li class="nav-item"><a href="/tentang" class="nav-link px-2 text-muted">Tentang Kami</a></li>
+                <li class="nav-item"><a href="/struktur" class="nav-link px-2 text-muted">Struktur Organisasi</a></li>
+                <li class="nav-item"><a href="/struktur#visi" class="nav-link px-2 text-muted">Visi Misi</a></li>
+                <li class="nav-item"><a href="/galeri" class="nav-link px-2 text-muted">Galeri</a></li>
             </ul>
             <p class="text-center text-muted">&copy; 2022 Company, Inc</p>
         </footer>

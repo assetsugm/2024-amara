@@ -124,14 +124,10 @@
     </div>
     <div class="row">
             <ul class="nav justify-content-start border-bottom pb-3 mb-3">
-                <li class="nav-item"><a href="#tentang" class="nav-link px-2 text-muted">Tentang Kami</a></li>
-                <li class="nav-item"><a href="#struktur" class="nav-link px-2 text-muted">Struktur Organisasi</a></li>
-                <li class="nav-item"><a href="#visi" class="nav-link px-2 text-muted">Visi Misi</a></li>
-                <li class="nav-item"><a href="#lokasi" class="nav-link px-2 text-muted">Lokasi</a></li>
-                <li class="nav-item"><a href="#galeri" class="nav-link px-2 text-muted">Galeri</a></li>
-                <li class="nav-item"><a href="#media" class="nav-link px-2 text-muted">Media Partner</a></li>
-                <li class="nav-item"><a href="#" class="nav-link px-2 text-muted">Vote</a></li>
-                <li class="nav-item"><a href="#" class="nav-link px-2 text-muted">Contact Us</a></li>
+                <li class="nav-item"><a href="/tentang" class="nav-link px-2 text-muted">Tentang Kami</a></li>
+                <li class="nav-item"><a href="/struktur" class="nav-link px-2 text-muted">Struktur Organisasi</a></li>
+                <li class="nav-item"><a href="/struktur#visi" class="nav-link px-2 text-muted">Visi Misi</a></li>
+                <li class="nav-item"><a href="/galeri" class="nav-link px-2 text-muted">Galeri</a></li>
                 <p class="text-center text-muted ms-auto">&copy; 2024, All Rights Reserved</p>
             </ul>
         </div>
